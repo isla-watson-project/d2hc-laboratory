@@ -10,3 +10,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Weapon & roll explorer](https://isla-watson-project.github.io/d2hc-laboratory/weapon-finder.html) · [70C.1 notes](WEAPON_ROLL_70C1.md)
 
 [Weapon statistics and timing](https://isla-watson-project.github.io/d2hc-laboratory/weapon-maths.html) · [70C.2 notes](WEAPON_MATHS_70C2.md)
+
+[Damage, ammunition and firing sequences](https://isla-watson-project.github.io/d2hc-laboratory/weapon-damage.html) · [70C.3 notes](WEAPON_DAMAGE_70C3.md)
