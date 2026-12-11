@@ -12,3 +12,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Weapon statistics and timing](https://isla-watson-project.github.io/d2hc-laboratory/weapon-maths.html) · [70C.2 notes](WEAPON_MATHS_70C2.md)
 
 [Damage, ammunition and firing sequences](https://isla-watson-project.github.io/d2hc-laboratory/weapon-damage.html) · [70C.3 notes](WEAPON_DAMAGE_70C3.md)
+
+[Practical weapon comparisons](https://isla-watson-project.github.io/d2hc-laboratory/weapon-practical.html) · [70C.4 notes](WEAPON_PRACTICAL_70C4.md)
