@@ -1,0 +1,18 @@
+{
+  "release": "70A-proposed-preparation-v0.1.0",
+  "website_version": "0.6.0",
+  "website_commit": "df6e95190c41c55aa04610bde5a16d78ef973527",
+  "website_sha256": "e3e928496f411c5c1bb4dde89168e75cf8f8db75ffb295f92906187ff956ec62",
+  "source_archive": "LAB-006",
+  "source_archive_sha256": "1ecc8b0f48a689be412670cbc9e126e33b9ddbd7a60f81a514a66471f12d0dec",
+  "public_sdk_checks": 847,
+  "full_archive_checks": 38291,
+  "production_approved": false,
+  "files": {
+    "sdk/core.cjs": "fe56ad649a248682a670bcefab6dac3f5ecbcf9f222c680395a34569d59cad09",
+    "sdk/index.cjs": "26e561d17dbc7855edf4a5121242dbace97aff638bc7647537188c6b354d69a6",
+    "sdk/smoke-test.cjs": "a2000428356795fe4abed5ad3ab9c39d4711c54f47de1c9a3f51a8affd0f3aa1",
+    "sdk/README.md": "8bdd95d917b04e69f517ed8838006d996f1a828526726accb8ef9024fa991bc4",
+    "ROADMAP.md": "63c154c58b0812a0d589ff17cb1ff3cad6162ec5d0ae54ec4b4a7f6aedf3beca"
+  }
+}
