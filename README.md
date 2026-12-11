@@ -16,3 +16,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Practical weapon comparisons](https://isla-watson-project.github.io/d2hc-laboratory/weapon-practical.html) · [70C.4 notes](WEAPON_PRACTICAL_70C4.md)
 
 [Integrated weapon intelligence](https://isla-watson-project.github.io/d2hc-laboratory/weapon-intelligence.html) · [70C.5 notes](WEAPON_INTEGRATED_70C5.md)
+
+[Complete Hunter assembly](https://isla-watson-project.github.io/d2hc-laboratory/hunter-assembly.html) · [70D.1 notes](HUNTER_ASSEMBLY_70D1.md)
