@@ -8,3 +8,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Integrated Hunter Armour Intelligence v0.5](https://isla-watson-project.github.io/d2hc-laboratory/armour-intelligence.html) · [Original 22-tool Laboratory](https://isla-watson-project.github.io/d2hc-laboratory/lab-006.html) · [70B.5 release notes](INTEGRATED_70B5.md)
 
 [Weapon & roll explorer](https://isla-watson-project.github.io/d2hc-laboratory/weapon-finder.html) · [70C.1 notes](WEAPON_ROLL_70C1.md)
+
+[Weapon statistics and timing](https://isla-watson-project.github.io/d2hc-laboratory/weapon-maths.html) · [70C.2 notes](WEAPON_MATHS_70C2.md)
