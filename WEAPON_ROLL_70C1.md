@@ -1,0 +1,3 @@
+# 70C.1 — Weapon roll intelligence
+
+Archived source-model preview, not live weapon legality or inventory certification. 2,208 weapon definitions, 97,443 randomized entries, 219 recipes, 22,728 recipe socket/plug combinations. 443,897 assertions and 184 Chromium checks. Exact partial socket selection, separate recipe/drop pools and declared inventory; conditional Siphon and intrinsic marker only. 24 requirement conflicts retained; 376 recipe-only unnamed hashes searchable by exact hash. No current acquisition or DPS ranking. Browser page embeds gzip data; uncompressed edition and JSON are in private versioned research archive. No production changes.
