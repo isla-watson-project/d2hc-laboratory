@@ -1,0 +1,1 @@
+module.exports={composer:require('./composer.cjs'),synergy:require('./synergy.cjs'),armourSearch:require('./search.cjs'),equipmentSearch:require('./equipment-search.cjs'),jointSearch:require('./joint-search.cjs'),autoSearch:require('./auto-search.cjs')};
