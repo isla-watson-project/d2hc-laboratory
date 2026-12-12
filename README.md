@@ -18,3 +18,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Integrated weapon intelligence](https://isla-watson-project.github.io/d2hc-laboratory/weapon-intelligence.html) · [70C.5 notes](WEAPON_INTEGRATED_70C5.md)
 
 [Complete Hunter assembly](https://isla-watson-project.github.io/d2hc-laboratory/hunter-assembly.html) · [70D.1 notes](HUNTER_ASSEMBLY_70D1.md)
+
+[Complete Hunter intelligence — updated same workspace](https://isla-watson-project.github.io/d2hc-laboratory/hunter-assembly.html) · [70D.2 notes](HUNTER_SYNERGY_70D2.md)
