@@ -1,0 +1,2288 @@
+{
+  "schema": "D2HC_ENCOUNTER_EVIDENCE_V1",
+  "version": "0.2.0-preview.2",
+  "asOf": "2026-12-13",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Bungie English Manifest, Record 59A",
+      "url": "https://www.bungie.net/common/destiny2_content/sqlite/en/world_sql_content_4cb61ea5896949005e95c255e7369197.content",
+      "kind": "official_definition",
+      "access": "pinned_archive",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Exact raw definition identities; 10 Dec snapshot",
+      "notes": "Raw archive previously retrieved 2026-12-10; verified local digest today. API and client version not captured."
+    },
+    {
+      "id": "S02",
+      "title": "Bungie Update 9.7.0",
+      "url": "https://static01.bungie.net/7/en/News/Article/destiny_update_9_7_0",
+      "kind": "official_patch",
+      "access": "body_read",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": "2026-06-09",
+      "scope": "Activities, raid/dungeon and Pantheon framework; lines 116–165, 190–194, 455–460",
+      "notes": ""
+    },
+    {
+      "id": "S03",
+      "title": "Monument of Triumph support guide",
+      "url": "https://help.bungie.net/hc/en-us/articles/49848696022548-Destiny-2-Monument-of-Triumph-and-Update-9-7-0-Support-Guide",
+      "kind": "official_help",
+      "access": "body_read",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 22–27, 48–116; evergreen framework and access requirements",
+      "notes": ""
+    },
+    {
+      "id": "S04",
+      "title": "Monument of Triumph is Live",
+      "url": "https://www.bungie.net/7/en-us/News/Article/monument_of_triumph_is_live",
+      "kind": "official_announcement",
+      "access": "body_read",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": "2026-06-09",
+      "scope": "Director changes; Pantheon/RAD overview, lines 147–151 and 291–300",
+      "notes": ""
+    },
+    {
+      "id": "S05",
+      "title": "Bungie Update 9.7.0.6",
+      "url": "https://www.bungie.net/7/en/News/Article/destiny_2_update_9_7_0_6",
+      "kind": "official_patch",
+      "access": "metadata_only",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Patch identity only; full body unavailable",
+      "notes": "20 Oct 2026 date reported by secondary sources; direct opens of primary and static mirrors failed."
+    },
+    {
+      "id": "S06",
+      "title": "SenseOS patch chronology",
+      "url": "https://senseos.gg/guides/destiny-2/latest-patch-notes/",
+      "kind": "community_summary",
+      "access": "search_extract",
+      "originGroup": "senseos",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "October 20 and November 19 update leads; November version/changes not established",
+      "notes": "Search extract only; direct article open failed."
+    },
+    {
+      "id": "S07",
+      "title": "PS5 Director bug forum report",
+      "url": "https://www.bungie.net/en-us/Forums/Post/265385289?page=0&sort=0",
+      "kind": "community_report",
+      "access": "search_extract",
+      "originGroup": "bungie_forum_user",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "User reports client label 9.7.0.7; not official patch authority",
+      "notes": ""
+    },
+    {
+      "id": "S08",
+      "title": "Aegis Boss Damage spreadsheet, Bosses",
+      "url": "https://docs.google.com/spreadsheets/d/1_5wtBjRYHHxuF4oJKDb_iOGZs-wTkzB6RYbnyNLbuz4/edit#gid=1346678363&range=A44:W45",
+      "kind": "specialist_sheet",
+      "access": "range_read",
+      "originGroup": "aegis",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Read only Bosses!A1:W63; selected rows 44–45; original spreadsheet unchanged",
+      "notes": "Modification time 2026-12-09T17:45:59.255Z. Row test dates, exact difficulty and Phase field units not present. Do not equate sheet modification with game test date."
+    },
+    {
+      "id": "S09",
+      "title": "Aegis final Hunter DPS rankings",
+      "url": "https://www.youtube.com/watch?v=CeyNi_EozfE",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "aegis",
+      "retrieved": "2026-12-13",
+      "published": "2026-11-08",
+      "scope": "Hunter rotation research lead only; video/transcript not inspected",
+      "notes": ""
+    },
+    {
+      "id": "S10",
+      "title": "Aegis Forever Guide to DPS",
+      "url": "https://www.youtube.com/watch?v=PeeSXUlyzeM",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "aegis",
+      "retrieved": "2026-12-13",
+      "published": "2026-11-21",
+      "scope": "Monument DPS research lead only; video/transcript not inspected",
+      "notes": ""
+    },
+    {
+      "id": "S11",
+      "title": "Shacknews Prophecy dungeon guide",
+      "url": "https://www.shacknews.com/article/118838/prophecy-dungeon-guide-destiny-2",
+      "kind": "historical_guide",
+      "access": "body_read",
+      "originGroup": "shacknews",
+      "retrieved": "2026-12-13",
+      "published": "2020-06-23",
+      "scope": "2020 original dungeon guide; lines 78–117, 155–178. Old weapon, Power and reward recommendations excluded.",
+      "notes": ""
+    },
+    {
+      "id": "S12",
+      "title": "Destinypedia Prophecy",
+      "url": "https://www.destinypedia.com/Prophecy",
+      "kind": "community_wiki",
+      "access": "body_read",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Dungeon guide lines 420–475; original context and later variants not resolved",
+      "notes": "No exact mechanic revision date inferred from search/crawl time."
+    },
+    {
+      "id": "S13",
+      "title": "Destinypedia Kell Echo",
+      "url": "https://www.destinypedia.com/Kell_Echo",
+      "kind": "community_wiki",
+      "access": "body_read",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Kell Echo description lines 435–439; no exact patch established",
+      "notes": ""
+    },
+    {
+      "id": "S14",
+      "title": "Destinypedia Phalanx Echo",
+      "url": "https://www.destinypedia.com/Phalanx_Echo",
+      "kind": "community_wiki",
+      "access": "search_extract",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Gameplay section; competing timing and mote values; page context unknown",
+      "notes": ""
+    },
+    {
+      "id": "S15",
+      "title": "Vaexil Prophecy guide",
+      "url": "https://vaexil.tv/destiny2/guides/dungeons/prophecy",
+      "kind": "community_guide",
+      "access": "search_extract",
+      "originGroup": "vaexil",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Guide labels itself checked August 1, 2026; links Shacknews; not counted as independent test",
+      "notes": "Body unavailable; no assumption that guide label identifies game test date."
+    },
+    {
+      "id": "S16",
+      "title": "SenseOS maintenance chronology",
+      "url": "https://senseos.gg/guides/destiny-2/maintenance-schedule/",
+      "kind": "community_summary",
+      "access": "search_extract",
+      "originGroup": "senseos",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "October 20 and November 19 reported maintenance; not patch contents",
+      "notes": ""
+    },
+    {
+      "id": "S17",
+      "title": "Destinypedia Dungeon",
+      "url": "https://www.destinypedia.com/Dungeon",
+      "kind": "community_wiki",
+      "access": "search_extract",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Alternate Rite of the Nine-style dungeon mechanic leads only; exact variant/currentity not assigned",
+      "notes": ""
+    },
+    {
+      "id": "S18",
+      "title": "Bungie TWID 10 July 2025",
+      "url": "https://www.bungie.net/7/en/News/article/twid_07_10_2025",
+      "kind": "official_announcement",
+      "access": "body_read",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": "2025-07-10",
+      "scope": "Lines 156–164, 405–417: original event end 15 July 2025",
+      "notes": "Not evidence that later repurposed difficulty definitions cannot ever return."
+    },
+    {
+      "id": "S19",
+      "title": "Destinypedia Dungeon, Rite of the Nine section",
+      "url": "https://www.destinypedia.com/Dungeon",
+      "kind": "community_wiki",
+      "access": "body_read",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 419–444: historical variant scope and encounter alterations",
+      "notes": "Reopened prior S17 URL; same origin, not independent corroboration."
+    },
+    {
+      "id": "S20",
+      "title": "Destinypedia Phalanx Echo, full body",
+      "url": "https://www.destinypedia.com/Phalanx_Echo",
+      "kind": "community_wiki",
+      "access": "body_read",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 425–432: competing mote and phase counts",
+      "notes": "Reopened prior S14 URL; same origin."
+    },
+    {
+      "id": "S21",
+      "title": "Guardian Sherpa Prophecy guide",
+      "url": "https://guardiansherpa.com/blogs/guides/prophecy-dungeon-guide",
+      "kind": "community_guide",
+      "access": "search_extract",
+      "originGroup": "guardian_sherpa",
+      "retrieved": "2026-12-13",
+      "published": "2026-11-04",
+      "scope": "Search extract reports five matching motes; article body inaccessible",
+      "notes": "Commercial guide, no direct test footage or difficulty stated."
+    },
+    {
+      "id": "S22",
+      "title": "Vaexil Prophecy companion",
+      "url": "https://vaexil.tv/destiny2/tools/dungeons/prophecy",
+      "kind": "community_guide",
+      "access": "search_extract",
+      "originGroup": "vaexil",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Search extract reports five matching motes and three per Knight; guide checked Aug 1, 2026",
+      "notes": "Same guide family as S15; not independent timing verification."
+    },
+    {
+      "id": "S23",
+      "title": "Vault of Glass wiki",
+      "url": "https://d2.destinygamewiki.com/wiki/Vault_of_Glass",
+      "kind": "community_wiki",
+      "access": "body_read",
+      "originGroup": "d2destinygamewiki",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 105–118, Templar shield, teleport, detainment and challenge",
+      "notes": "No exact patch or difficulty assigned."
+    },
+    {
+      "id": "S24",
+      "title": "Shacknews Templar challenge",
+      "url": "https://www.shacknews.com/article/125293/out-of-its-way-vault-of-glass-raid-challenge-destiny-2",
+      "kind": "historical_guide",
+      "access": "body_read",
+      "originGroup": "shacknews",
+      "retrieved": "2026-12-13",
+      "published": "2021-06-23",
+      "scope": "Lines 44–49: historical teleport blocking and added Praetorians",
+      "notes": "Historical weapon recommendations omitted."
+    },
+    {
+      "id": "S25",
+      "title": "Shacknews Garden of Salvation",
+      "url": "https://www.shacknews.com/article/114369/garden-of-salvation-raid-guide-destiny-2",
+      "kind": "historical_guide",
+      "access": "body_read",
+      "originGroup": "shacknews",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 171–195: mote setup, eyes, retreating boss",
+      "notes": "2019 guide; no current patch certification."
+    },
+    {
+      "id": "S26",
+      "title": "Destinypedia Garden of Salvation",
+      "url": "https://www.destinypedia.com/Garden_of_Salvation",
+      "kind": "community_wiki",
+      "access": "body_read",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 478–491: distinct Defeat encounter, eye clearing and retreat",
+      "notes": "Do not merge Evade, Summon and Defeat encounters."
+    },
+    {
+      "id": "S27",
+      "title": "Aegis Bosses rows 7 and 12",
+      "url": "https://docs.google.com/spreadsheets/d/1_5wtBjRYHHxuF4oJKDb_iOGZs-wTkzB6RYbnyNLbuz4/edit#gid=1346678363&range=A7:W12",
+      "kind": "specialist_sheet",
+      "access": "range_read",
+      "originGroup": "aegis",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Bosses rows 7,12; columns M,Q,U,W; read A1:W63",
+      "notes": "Modified 2026-12-09T17:45:59.255Z; exact test date, mode, phase units unknown."
+    },
+    {
+      "id": "S28",
+      "title": "December dungeon DPS video",
+      "url": "https://www.youtube.com/watch?v=BR9bNebzaAM",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "youtube_creator_unverified",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Search result published six days before retrieval; chapter offsets 04:12 Phalanx, 04:40 Kell",
+      "notes": "Video/transcript inaccessible. Chapter offsets are not encounter timings; creator not independently confirmed."
+    },
+    {
+      "id": "S29",
+      "title": "Bungie Server and Update Status",
+      "url": "https://help.bungie.net/hc/en-us/articles/360049199271-Destiny-Server-and-Update-Status",
+      "kind": "official_help",
+      "access": "search_extract",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Search extract reports 19 November 2026 update; direct open returned older July schedule",
+      "notes": "Exact build label and change list unresolved; announcement is not patch body."
+    },
+    {
+      "id": "S30",
+      "title": "MP1st November update report",
+      "url": "https://mp1st.com/title-updates-and-patches/destiny-2-update-4-04-1-199-released-on-november-19",
+      "kind": "community_summary",
+      "access": "search_extract",
+      "originGroup": "mp1st",
+      "retrieved": "2026-12-13",
+      "published": "2026-11-19",
+      "scope": "Secondary report console labels 4.04/1.199; body inaccessible",
+      "notes": "Do not equate platform package labels with Bungie client build or infer changes."
+    },
+    {
+      "id": "S31",
+      "title": "Power Up Gaming — Sere final boss",
+      "url": "https://powerupgaming.co.uk/2025/12/17/how-to-beat-dredgen-sere-equilibrium-final-boss-guide/",
+      "kind": "historical_guide",
+      "access": "body_read",
+      "originGroup": "powerupgaming",
+      "retrieved": "2026-12-13",
+      "published": "2025-12-17",
+      "scope": "Lines 40–99: kill/Compel, damage termination, hazard",
+      "notes": "Launch-era guide; no exact mode/patch."
+    },
+    {
+      "id": "S32",
+      "title": "Community Equilibrium encounter guide",
+      "url": "https://www.reddit.com/r/DestinyTheGame/comments/1pn4562/complete_guide_for_equilibrium_dungeon/",
+      "kind": "community_report",
+      "access": "body_read",
+      "originGroup": "reddit_equilibrium_author",
+      "retrieved": "2026-12-13",
+      "published": "2025-12-15",
+      "scope": "Lines 121–165, 188–247: five Shadows, timers, threshold and updates",
+      "notes": "Author describes Normal/Contest; timing not independently measured, edited through at least Jan 2026."
+    },
+    {
+      "id": "S33",
+      "title": "Desert Perpetual full raid guide",
+      "url": "https://soup-spoon.github.io/Desert-Perpetual-Raid-Guide/",
+      "kind": "community_guide",
+      "access": "body_read",
+      "originGroup": "soup_spoon",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Lines 264–304: pylon setup, Chronon extension, rotating beams, final stand",
+      "notes": "Exact patch, Feats and test date unavailable; old loadout recommendations excluded."
+    },
+    {
+      "id": "S34",
+      "title": "Vaexil Normal Desert Perpetual",
+      "url": "https://vaexil.tv/destiny2/guides/raids/desert-perpetual/normal",
+      "kind": "community_guide",
+      "access": "search_extract",
+      "originGroup": "vaexil",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Normal guide extract: paired eye sets and horizontal/vertical apertures",
+      "notes": "Direct body failed; not counted as body-read corroboration."
+    },
+    {
+      "id": "S35",
+      "title": "Destinypedia Desert Perpetual",
+      "url": "https://www.destinypedia.com/Desert_Perpetual",
+      "kind": "community_wiki",
+      "access": "search_extract",
+      "originGroup": "destinypedia",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Chronon deposits and three extension checks lead",
+      "notes": "Direct body unavailable."
+    },
+    {
+      "id": "S36",
+      "title": "Vaexil Epic Desert Perpetual",
+      "url": "https://vaexil.tv/destiny2/guides/raids/desert-perpetual/epic",
+      "kind": "community_guide",
+      "access": "search_extract",
+      "originGroup": "vaexil",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Epic variant guide; short damage window lead",
+      "notes": "Not equivalent to Normal; not full body read."
+    },
+    {
+      "id": "S37",
+      "title": "Bungie Update 9.7.0.2",
+      "url": "https://origin-static01.bungie.net/7/en/News/Article/destiny_update_9_7_0_2",
+      "kind": "official_patch",
+      "access": "body_read",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": "2026-06-23",
+      "scope": "Lines 105–110: Pantheon Consecrated Mind Enlightened interaction; Argos skip and Calus fixes",
+      "notes": ""
+    },
+    {
+      "id": "S38",
+      "title": "Bungie Update 9.7.0.3",
+      "url": "https://www.bungie.net/7/en/News/Article/destiny_2_update_9_7_0_3",
+      "kind": "official_patch",
+      "access": "body_read",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": "2026-07-07",
+      "scope": "Lines 119–127: Pantheon Divinity cage damage, remote tether restoration and Duality Master availability",
+      "notes": ""
+    },
+    {
+      "id": "S39",
+      "title": "Aegis Bosses rows 29,33,37,40,62,63",
+      "url": "https://docs.google.com/spreadsheets/d/1_5wtBjRYHHxuF4oJKDb_iOGZs-wTkzB6RYbnyNLbuz4/edit#gid=1346678363&range=A29:W63",
+      "kind": "specialist_sheet",
+      "access": "range_read",
+      "originGroup": "aegis",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Read Bosses!A1:W63; selected rows 29,33,37,40,62,63; Phase column U, description W",
+      "notes": "Original modified date 2026-12-09; no test date, exact Feats or units in rows. Read-only."
+    },
+    {
+      "id": "S40",
+      "title": "Hunter 5 Feat Equilibrium recording lead",
+      "url": "https://www.youtube.com/watch?v=pq4FFOJcaIQ",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "youtube_creator_unverified",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Description claims two Hunters, five Feats, Kill 1/Compel 4 and threshold tail",
+      "notes": "Renegades description; footage and transcript not watched."
+    },
+    {
+      "id": "S41",
+      "title": "Solo Vexcalibur Equilibrium recording lead",
+      "url": "https://www.youtube.com/watch?v=gZWRgBk6WnA",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "youtube_creator_unverified",
+      "retrieved": "2026-12-13",
+      "published": "2026-06-25",
+      "scope": "Description claims each killed copy reduces phase time",
+      "notes": "Footage not watched; no Hunter performance ranking."
+    },
+    {
+      "id": "S42",
+      "title": "Epic Koregos duo recording lead",
+      "url": "https://www.youtube.com/watch?v=0xLRdWKe89k",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "youtube_creator_unverified",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Description labels Epic mini-phase damage and final stand",
+      "notes": "Footage not watched; chapter offsets not damage durations."
+    },
+    {
+      "id": "S43",
+      "title": "Koregos contest recording lead",
+      "url": "https://www.youtube.com/watch?v=ICimtyOtfC4",
+      "kind": "specialist_video",
+      "access": "metadata_only",
+      "originGroup": "youtube_creator_unverified",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "scope": "Description reports final stand changes to vertical crit spots",
+      "notes": "Footage not watched; contest not Standard."
+    },
+    {
+      "id": "S44",
+      "title": "October patch Korean official search entry",
+      "url": "https://www.bungie.net/7/ko/News/Article/destiny_2_update_9_7_0_6",
+      "kind": "official_patch",
+      "access": "search_extract",
+      "originGroup": "bungie",
+      "retrieved": "2026-12-13",
+      "published": "2026-10-20",
+      "scope": "Search extract supplies 9.7.0.6 identity and date",
+      "notes": "Primary body still inaccessible; cannot reconcile changes."
+    },
+    {
+      "id": "S45",
+      "title": "Shacknews Equilibrium guide",
+      "url": "https://www.shacknews.com/article/147168/how-to-complete-the-equilibrium-dungeon-in-destiny-2",
+      "kind": "historical_guide",
+      "access": "body_read",
+      "originGroup": "shacknews",
+      "retrieved": "2026-12-13",
+      "published": "2025-12-13",
+      "scope": "Lines 35–52: launch guide, three encounters and Gathering Shadow",
+      "notes": "Only opening extract used; no quantitative claim."
+    },
+    {
+      "id": "S46",
+      "title": "The Game Post Equilibrium guide",
+      "url": "https://thegamepost.com/destiny-2-equilibrium-dungeon-guide/",
+      "kind": "historical_guide",
+      "access": "body_read",
+      "originGroup": "thegamepost",
+      "retrieved": "2026-12-13",
+      "published": "2025-12-14",
+      "scope": "Lines 55–74: dungeon scope and encounters",
+      "notes": "Launch entitlement not assumed current."
+    }
+  ],
+  "claims": [
+    {
+      "id": "A01",
+      "field": "entryPath",
+      "value": "Destinations → Raids and Dungeons",
+      "unit": null,
+      "scope": "activity framework",
+      "status": "DATED_OFFICIAL",
+      "evidence": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "patch": "9.7.0",
+      "difficulty": null,
+      "notes": "June framework only, exact current node and account entitlement not tested."
+    },
+    {
+      "id": "A02",
+      "field": "pantheonFramework",
+      "value": "Multi-boss and weekly individual-boss rotations",
+      "unit": null,
+      "scope": "activity framework",
+      "status": "DATED_OFFICIAL",
+      "evidence": [
+        "S02",
+        "S04"
+      ],
+      "patch": "9.7.0",
+      "difficulty": null,
+      "notes": "Do not identify current rotation from the launch schedule."
+    },
+    {
+      "id": "A03",
+      "field": "lastKnownPatchLead",
+      "value": "9.7.0.6",
+      "unit": null,
+      "scope": "patch chronology",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S05",
+        "S06",
+        "S16"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Identified patch page, not its full contents or last actual client version."
+    },
+    {
+      "id": "A04",
+      "field": "laterClientLead",
+      "value": "9.7.0.7",
+      "unit": null,
+      "scope": "patch chronology",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S07",
+        "S16"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "PS5 forum user label and November update lead, no official equivalence established."
+    },
+    {
+      "id": "P01",
+      "field": "setup",
+      "value": "Clear four matching Light/Dark pillars to remove immunity.",
+      "unit": null,
+      "scope": "original encounter setup",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S11",
+        "S12"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Two guide origins agree on broad mechanic; independence and current variant not established."
+    },
+    {
+      "id": "P02",
+      "field": "damageHazard",
+      "value": "Shield pressure, knockback and shielding adds interfere with attacks.",
+      "unit": null,
+      "scope": "original encounter damage",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S11",
+        "S12",
+        "S14"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Qualitative; no exposure/uptime estimate."
+    },
+    {
+      "id": "P03",
+      "field": "damageDuration",
+      "value": 50,
+      "unit": "s",
+      "scope": "original damage phase, exact difficulty unknown",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S12"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Wiki narrative; no patch or live timing test."
+    },
+    {
+      "id": "P04",
+      "field": "damageDuration",
+      "value": 30,
+      "unit": "s",
+      "scope": "original damage phase, exact difficulty unknown",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S14"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Different page within same wiki; do not resolve by counting pages."
+    },
+    {
+      "id": "P05",
+      "field": "reportedPhaseField",
+      "value": 50,
+      "unit": null,
+      "scope": "Aegis Bosses row44, column U",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S08"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Raw source Phase field, units/conditions not verified; not a current stopwatch measurement."
+    },
+    {
+      "id": "P06",
+      "field": "motesToCharge",
+      "value": 5,
+      "unit": "count",
+      "scope": "mote rule in historical dungeon guides",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S11",
+        "S12"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Original guide context; difficulty/version not confirmed."
+    },
+    {
+      "id": "P07",
+      "field": "motesToCharge",
+      "value": 8,
+      "unit": "count",
+      "scope": "mote rule in historical dungeon guides",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S14"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Competing report; no verified mode mapping."
+    },
+    {
+      "id": "K01",
+      "field": "setup",
+      "value": "Cleanse three matching pillars, remove projections and deal with the spawned Ogres.",
+      "unit": null,
+      "scope": "original encounter setup",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S11",
+        "S13"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Two guide origins agree on general sequence; current exact mode not tested."
+    },
+    {
+      "id": "K02",
+      "field": "movement",
+      "value": "Follow retreating boss through the platform corridor; sniper adds and a displacement attack interrupt damage.",
+      "unit": null,
+      "scope": "original encounter damage",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S11",
+        "S13"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No guaranteed clear firing time or continuous precision opportunity."
+    },
+    {
+      "id": "K03",
+      "field": "hazard",
+      "value": "Stay in boss proximity to avoid Dark Entropy; reported lethal at ten stacks.",
+      "unit": null,
+      "scope": "original encounter damage",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S11",
+        "S13"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Do not promote threshold to current mode guarantee."
+    },
+    {
+      "id": "K04",
+      "field": "finalPlatformDuration",
+      "value": 20,
+      "unit": "s",
+      "scope": "final-platform segment only",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S11"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Approximate historical end-platform dwell, not total phase."
+    },
+    {
+      "id": "K05",
+      "field": "reportedPhaseField",
+      "value": 105,
+      "unit": null,
+      "scope": "Aegis Bosses row45, column U",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S08"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Raw source Phase field, conditions and units unconfirmed; not directly comparable to final-platform segment."
+    },
+    {
+      "id": "K06",
+      "field": "damageDisplayCaution",
+      "value": "Source row warns wipe-screen damage is overstated.",
+      "unit": null,
+      "scope": "Aegis Bosses row45, column M",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S08"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Do not derive boss health or actual damage from wipe totals."
+    },
+    {
+      "id": "K07",
+      "field": "alternateVariantLead",
+      "value": "Possible pillar-based extension mechanic in variant dungeon.",
+      "unit": null,
+      "scope": "unresolved alternate variant",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S17"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No exact activity hash or patch mapping; never apply to original encounter by default."
+    },
+    {
+      "id": "P08",
+      "field": "motesToCharge",
+      "value": 8,
+      "unit": "count",
+      "scope": "Phalanx page gameplay; mode unknown",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S20"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Full body read confirms page reports four drops per Knight and eight for charge; not independent from P07."
+    },
+    {
+      "id": "P09",
+      "field": "motesToCharge",
+      "value": 5,
+      "unit": "count",
+      "scope": "post-MoT guide extracts; precise mode unknown",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S21",
+        "S22"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Newer guide leads agree with original five, but neither source was fully accessible."
+    },
+    {
+      "id": "P10",
+      "field": "alternateVariantRule",
+      "value": "Disperse the marked pillar first.",
+      "unit": null,
+      "scope": "historical Rite of the Nine only",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S19"
+      ],
+      "patch": null,
+      "difficulty": "Eternity or Ultimatum",
+      "notes": "Not assigned to live Standard."
+    },
+    {
+      "id": "K08",
+      "field": "alternateVariantRule",
+      "value": "Deposit Light Motes at white pillars to stun the boss and extend damage.",
+      "unit": null,
+      "scope": "historical Rite of the Nine only",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S19"
+      ],
+      "patch": null,
+      "difficulty": "Eternity or Ultimatum",
+      "notes": "Extension duration unknown; not assigned to live Standard."
+    },
+    {
+      "id": "A05",
+      "field": "historicalEventEnd",
+      "value": "2025-07-15",
+      "unit": null,
+      "scope": "original Rite of the Nine event announced end",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S18"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Historical official announcement; no assertion of current variant availability."
+    },
+    {
+      "id": "A06",
+      "field": "laterUpdateLead",
+      "value": "2026-11-19",
+      "unit": null,
+      "scope": "official search extract and secondary console package report",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S29",
+        "S30"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Official direct-open page stale; full patch notes and exact client mapping unavailable."
+    },
+    {
+      "id": "T01",
+      "field": "vulnerability",
+      "value": "Relic projectile removes shield; successful teleport restores it.",
+      "unit": null,
+      "scope": "historical reprised Vault of Glass",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S23",
+        "S24"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Dated mechanic reports; current variant not verified."
+    },
+    {
+      "id": "T02",
+      "field": "extension",
+      "value": "Blocking teleport can prolong damage but adds enemy pressure.",
+      "unit": null,
+      "scope": "historical reprised Vault of Glass",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S23",
+        "S24"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Assign blocker; damage time and role burden vary."
+    },
+    {
+      "id": "T03",
+      "field": "hazard",
+      "value": "Detainment prevents individual attacks until freed.",
+      "unit": null,
+      "scope": "historical Templar damage",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S23"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No frequency or downtime estimated."
+    },
+    {
+      "id": "T04",
+      "field": "reportedPhaseField",
+      "value": 15,
+      "unit": null,
+      "scope": "Aegis Bosses U12, description W12: no teleport from first break",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S27"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Raw phase field; do not use as time for extended teleport-block strategy."
+    },
+    {
+      "id": "T05",
+      "field": "damageStateLead",
+      "value": "Source notes reduced explosive damage outside raised state.",
+      "unit": null,
+      "scope": "Aegis Bosses M12",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S27"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Exact modifier, state and patch unresolved; no coefficient."
+    },
+    {
+      "id": "G01",
+      "field": "setup",
+      "value": "Bank motes and clear the visible eyes to expose the weak point.",
+      "unit": null,
+      "scope": "historical Defeat the Consecrated Mind encounter",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S25",
+        "S26"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "30 motes reported by both historical guides; not used as current rule."
+    },
+    {
+      "id": "G02",
+      "field": "movement",
+      "value": "Follow retreating boss while targeting exposed center.",
+      "unit": null,
+      "scope": "historical damage segment",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S25",
+        "S26"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No guaranteed precision uptime; approach and blocking barrier matter."
+    },
+    {
+      "id": "G03",
+      "field": "hazard",
+      "value": "Wrong or missed eye mechanic can kill a detained player; excessive proximity during retreat is dangerous.",
+      "unit": null,
+      "scope": "historical encounter",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S25",
+        "S26"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No measured safety radius."
+    },
+    {
+      "id": "G04",
+      "field": "reportedPhaseField",
+      "value": 20.733,
+      "unit": null,
+      "scope": "Aegis Bosses U7",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S27"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Raw Phase field; exact unit, start and end unknown."
+    },
+    {
+      "id": "G05",
+      "field": "scopeLead",
+      "value": "Source mechanics field includes twelve eyes and backwards movement.",
+      "unit": null,
+      "scope": "Aegis Bosses Q7",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S27"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Do not equate source twelve with historical six visible eyes; action/phase definition not established."
+    },
+    {
+      "id": "SERE01",
+      "field": "setup",
+      "value": "Clear objectives in both realms using the Shadow mechanic before damage.",
+      "unit": null,
+      "scope": "Equilibrium launch-era",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S31",
+        "S32"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": ""
+    },
+    {
+      "id": "SERE02",
+      "field": "phaseTermination",
+      "value": "Compel increases firing opportunity; killing Shadows increases the damage threshold.",
+      "unit": null,
+      "scope": "Equilibrium launch-era",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S31",
+        "S32"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Not a hard clipping cap; threshold may shorten remaining time."
+    },
+    {
+      "id": "SERE03",
+      "field": "hazard",
+      "value": "Arc coils can create lethal pressure around phase transitions; plan a safe exit.",
+      "unit": null,
+      "scope": "Equilibrium launch-era",
+      "status": "SUPPORTED_PRACTICAL",
+      "evidence": [
+        "S31",
+        "S32"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": ""
+    },
+    {
+      "id": "SERE04",
+      "field": "damageDuration",
+      "value": 20,
+      "unit": "s",
+      "scope": "All five killed, community report",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S32"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Normal/Contest guide; exact applicability unspecified."
+    },
+    {
+      "id": "SERE05",
+      "field": "damageDuration",
+      "value": 30,
+      "unit": "s",
+      "scope": "All five compelled, community report",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S32"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Not current certified."
+    },
+    {
+      "id": "SERE06",
+      "field": "thresholdTailLead",
+      "value": "Threshold success reportedly resets remaining time to two seconds except near the end.",
+      "unit": null,
+      "scope": "Launch-era author report",
+      "status": "HISTORICAL",
+      "evidence": [
+        "S32"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Displayed timer vs actual impact window unverified. Do not implement hard clipping."
+    },
+    {
+      "id": "SERE07",
+      "field": "reportedPhaseField",
+      "value": 37.45,
+      "unit": null,
+      "scope": "Aegis Bosses U63; W63 five compels",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Units, timing boundaries and exact mode not established."
+    },
+    {
+      "id": "SERE08",
+      "field": "recordingLead",
+      "value": "Hunter five-Feat and solo recording descriptions support further testing of Compel and threshold termination.",
+      "unit": null,
+      "scope": "Video description only",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S40",
+        "S41"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Not watched, no measured result."
+    },
+    {
+      "id": "KN01",
+      "field": "setup",
+      "value": "Coordinate pylon positions after reaching the upper platform.",
+      "unit": null,
+      "scope": "Normal-style raid guide",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S33"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Patch and Feats unresolved."
+    },
+    {
+      "id": "KN02",
+      "field": "extension",
+      "value": "A designated player deposits matching Chronons during damage to extend the phase.",
+      "unit": null,
+      "scope": "Normal-style raid guide",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S33",
+        "S35"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Second source search only; not independent verified timing."
+    },
+    {
+      "id": "KN03",
+      "field": "hazard",
+      "value": "Rotating beams and extension duties interrupt individual firing opportunities.",
+      "unit": null,
+      "scope": "Normal-style raid guide",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S33"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": ""
+    },
+    {
+      "id": "KN04",
+      "field": "finalStand",
+      "value": "Main and final-stand damage apertures have different orientations; brief immunity transition reported.",
+      "unit": null,
+      "scope": "Normal-style guide",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S33",
+        "S34"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No current exact threshold or delay assigned."
+    },
+    {
+      "id": "KN05",
+      "field": "reportedPhaseField",
+      "value": 80,
+      "unit": null,
+      "scope": "Aegis U29, Desert Perpetual (not Epic)",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Units, patch, extensions and role unspecified."
+    },
+    {
+      "id": "KE01",
+      "field": "variantLead",
+      "value": "Epic guide and video descriptions identify distinct damage sequences and final stand.",
+      "unit": null,
+      "scope": "Epic only",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S36",
+        "S42"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No full guide or footage read; no transfer from Normal."
+    },
+    {
+      "id": "KE02",
+      "field": "reportedPhaseField",
+      "value": 41.683,
+      "unit": null,
+      "scope": "Aegis U33, Desert Perpetual - Epic",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Exact mode, units and test dates unknown."
+    },
+    {
+      "id": "KE03",
+      "field": "mechanicsSource",
+      "value": "Source lists rotating lasers and crystal interactions.",
+      "unit": null,
+      "scope": "Aegis Q33, Epic row",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "No exact mechanic timing inferred."
+    },
+    {
+      "id": "PC01",
+      "field": "remoteTether",
+      "value": "9.7.0.2 prevented outer-pylon Enlightened gain from central tether.",
+      "unit": null,
+      "scope": "Pantheon only",
+      "status": "DATED_OFFICIAL",
+      "evidence": [
+        "S37"
+      ],
+      "patch": "9.7.0.2",
+      "difficulty": null,
+      "notes": ""
+    },
+    {
+      "id": "PC02",
+      "field": "remoteTether",
+      "value": "9.7.0.3 restored remote tether behaviour, reversing the earlier fix.",
+      "unit": null,
+      "scope": "Pantheon only",
+      "status": "DATED_OFFICIAL",
+      "evidence": [
+        "S38"
+      ],
+      "patch": "9.7.0.3",
+      "difficulty": null,
+      "notes": ""
+    },
+    {
+      "id": "PC03",
+      "field": "reportedPhaseField",
+      "value": 23.883,
+      "unit": null,
+      "scope": "Aegis U37 Pantheon Consecrated",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Not Garden row; mode and units unknown."
+    },
+    {
+      "id": "PI01",
+      "field": "divinityCage",
+      "value": "Divinity and hits to its cage do not damage Insurrection Prime after the fix.",
+      "unit": null,
+      "scope": "Pantheon only",
+      "status": "DATED_OFFICIAL",
+      "evidence": [
+        "S38"
+      ],
+      "patch": "9.7.0.3",
+      "difficulty": null,
+      "notes": "Do not infer other debuff behaviour or later currentness."
+    },
+    {
+      "id": "PI02",
+      "field": "reportedPhaseField",
+      "value": 38.8,
+      "unit": null,
+      "scope": "Aegis U40 Pantheon Insurrection Prime",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Exact variant and units unknown."
+    },
+    {
+      "id": "PI03",
+      "field": "damageHitboxLead",
+      "value": "Source notes hitbox complications rather than universal splash immunity.",
+      "unit": null,
+      "scope": "Aegis M40",
+      "status": "SUPPORTED_SOURCE",
+      "evidence": [
+        "S39"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Not measured by D2HC; does not override official Divinity restriction."
+    },
+    {
+      "id": "A07",
+      "field": "patchDateLead",
+      "value": "9.7.0.6 dated 20 October 2026 in official search extract.",
+      "unit": null,
+      "scope": "Official index only",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "S44"
+      ],
+      "patch": null,
+      "difficulty": null,
+      "notes": "Full body still unavailable. November contents unresolved."
+    }
+  ],
+  "encounters": [
+    {
+      "id": "prophecy.phalanx-echo",
+      "name": "Phalanx Echo",
+      "activityFamily": "Prophecy",
+      "candidateActivityHashes": [
+        715153594,
+        1077850348,
+        1788465402,
+        3193125350,
+        3637651331,
+        4148187374
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "A05",
+        "A06",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Prioritize surviving knockback and removing shielding enemies before evaluating short burst damage."
+    },
+    {
+      "id": "prophecy.kell-echo",
+      "name": "Kell Echo",
+      "activityFamily": "Prophecy",
+      "candidateActivityHashes": [
+        715153594,
+        1077850348,
+        1788465402,
+        3193125350,
+        3637651331,
+        4148187374
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "A05",
+        "A06",
+        "K08"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Budget movement, add control and time in the protective area before comparing precision-heavy and mobile damage options."
+    },
+    {
+      "id": "vault-of-glass.templar",
+      "name": "Templar",
+      "activityFamily": "Vault of Glass",
+      "candidateActivityHashes": [
+        1485585878,
+        1681562271,
+        3022541210,
+        3711931140,
+        3881495763
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A06",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Assign teleport blocker separately; compare burst and extended fire time only when strategy is declared."
+    },
+    {
+      "id": "garden-of-salvation.consecrated-mind",
+      "name": "Consecrated Mind",
+      "activityFamily": "Garden of Salvation",
+      "candidateActivityHashes": [
+        1042180643,
+        2497200493,
+        2659723068,
+        3458480158,
+        3845997235
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Prioritize fast eye clearing, moving precision opportunities and avoiding unsafe proximity."
+    },
+    {
+      "id": "equilibrium.dredgen-sere",
+      "name": "Dredgen Sere",
+      "activityFamily": "Equilibrium",
+      "candidateActivityHashes": [
+        1754635208,
+        2727361621
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "SERE01",
+        "SERE02",
+        "SERE03",
+        "SERE04",
+        "SERE05",
+        "SERE06",
+        "SERE07",
+        "SERE08"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Choose a Compel/kill strategy before comparing rotations. Retain survival and safe exit; threshold behaviour remains unverified."
+    },
+    {
+      "id": "desert-perpetual.koregos",
+      "name": "Koregos — Normal-family",
+      "activityFamily": "The Desert Perpetual",
+      "candidateActivityHashes": [
+        1044919065,
+        3896382790
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "KN01",
+        "KN02",
+        "KN03",
+        "KN04",
+        "KN05"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Keep extension duties separate from dedicated firing time. Reserve a suitable burst option for final stand only if evidence supports it."
+    },
+    {
+      "id": "desert-perpetual-epic.koregos",
+      "name": "Koregos — Epic-family",
+      "activityFamily": "The Desert Perpetual (Epic)",
+      "candidateActivityHashes": [
+        2586252122,
+        3817322389
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "KE01",
+        "KE02",
+        "KE03"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Do not transfer Normal timings, extensions or role assumptions into Epic."
+    },
+    {
+      "id": "pantheon.consecrated-mind",
+      "name": "Consecrated Mind — Pantheon",
+      "activityFamily": "Pantheon",
+      "candidateActivityHashes": [
+        3975235718
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A02",
+        "PC01",
+        "PC02",
+        "PC03"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Separate from Garden of Salvation; July patch chronology retained. Current featured access unknown."
+    },
+    {
+      "id": "pantheon.insurrection-prime",
+      "name": "Insurrection Prime — Pantheon",
+      "activityFamily": "Pantheon",
+      "candidateActivityHashes": [
+        206811036,
+        747671496
+      ],
+      "bossDefinitionHash": null,
+      "confirmedPhaseHash": null,
+      "claims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A02",
+        "PI01",
+        "PI02",
+        "PI03"
+      ],
+      "currentCertification": false,
+      "unknowns": [
+        "exactLiveActivityHash",
+        "clientPatch",
+        "difficultyAndModifiers",
+        "currentAvailability",
+        "entryEntitlement",
+        "bossDefinitionHash",
+        "phaseHashMapping",
+        "damageWindowSeconds",
+        "targetVulnerabilityAndCritAccess",
+        "championRequirements",
+        "equipmentLocks",
+        "ammoAndRallyRules",
+        "chargeAndBuffRetention",
+        "liveHealthAndDamageScaling",
+        "currentRewardsAndTriumphs"
+      ],
+      "practicalReview": "Do not model damage via Divinity cage as legal after the dated July fix. Other interactions and current patch unresolved."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "C01",
+      "claimIds": [
+        "P03",
+        "P04"
+      ],
+      "type": "CONFLICTING_VALUES",
+      "resolution": null,
+      "notes": "50 versus 30 seconds; same wiki group, possibly different revision or mode. Aegis P05 separate metric, not a deciding vote."
+    },
+    {
+      "id": "C02",
+      "claimIds": [
+        "P06",
+        "P07"
+      ],
+      "type": "CONFLICTING_VALUES",
+      "resolution": null,
+      "notes": "Five versus eight motes, unspecified mode; preserve both."
+    },
+    {
+      "id": "C03",
+      "claimIds": [
+        "K04",
+        "K05"
+      ],
+      "type": "DIFFERENT_SCOPE",
+      "resolution": null,
+      "notes": "Final platform dwell vs unlabeled Phase field; not a direct contradiction."
+    },
+    {
+      "id": "C04",
+      "claimIds": [
+        "A03",
+        "A04"
+      ],
+      "type": "PATCH_COVERAGE_GAP",
+      "resolution": null,
+      "notes": "Later client lead, not a confirmed successor patch or proof that encounter mechanics unchanged."
+    },
+    {
+      "id": "C05",
+      "claimIds": [
+        "P06",
+        "P08",
+        "P09"
+      ],
+      "type": "CONFLICTING_VALUES",
+      "resolution": null,
+      "notes": "Full body confirms competing eight-count source; more recent guide extracts report five. No exact mode or direct current gameplay proof."
+    },
+    {
+      "id": "C06",
+      "claimIds": [
+        "K07",
+        "K08",
+        "A05"
+      ],
+      "type": "HISTORICAL_VARIANT_SCOPE",
+      "resolution": null,
+      "notes": "Variant extension scoped to historic event by source; cannot transfer to Standard or infer launchability."
+    },
+    {
+      "id": "C07",
+      "claimIds": [
+        "A04",
+        "A06"
+      ],
+      "type": "PATCH_COVERAGE_GAP",
+      "resolution": null,
+      "notes": "New evidence of reported November update, not official patch contents or version equivalence."
+    },
+    {
+      "id": "C08",
+      "claimIds": [
+        "T02",
+        "T04"
+      ],
+      "type": "DIFFERENT_SCOPE",
+      "resolution": null,
+      "notes": "Raw phase field described as no teleport from first break is not a measurement of an extended blocked phase."
+    },
+    {
+      "id": "C09",
+      "claimIds": [
+        "G01",
+        "G05"
+      ],
+      "type": "DIFFERENT_SCOPE",
+      "resolution": null,
+      "notes": "Historical six visible eyes before damage and spreadsheet twelve eyes mechanics summary have no verified same metric or mode."
+    },
+    {
+      "id": "C10",
+      "claimIds": [
+        "SERE05",
+        "SERE07"
+      ],
+      "type": "DIFFERENT_SCOPE",
+      "resolution": null,
+      "notes": "All-Compel 30 seconds versus raw spreadsheet Phase 37.45; no equivalence established."
+    },
+    {
+      "id": "C11",
+      "claimIds": [
+        "SERE02",
+        "SERE06"
+      ],
+      "type": "THRESHOLD_SEMANTICS",
+      "resolution": null,
+      "notes": "Threshold may trigger a short remaining window rather than cap all damage. Do not implement min(total,threshold) as game rule."
+    },
+    {
+      "id": "C12",
+      "claimIds": [
+        "KN05",
+        "KE02"
+      ],
+      "type": "DIFFERENT_SCOPE",
+      "resolution": null,
+      "notes": "Normal and Epic separate rows and candidate definitions, not a single duration."
+    },
+    {
+      "id": "C13",
+      "claimIds": [
+        "PC01",
+        "PC02"
+      ],
+      "type": "DATED_SUPERSESSION",
+      "resolution": null,
+      "notes": "Known chronological reversal as of 9.7.0.3; resolution remains null for live application."
+    },
+    {
+      "id": "C14",
+      "claimIds": [
+        "G04",
+        "PC03"
+      ],
+      "type": "DIFFERENT_SCOPE",
+      "resolution": null,
+      "notes": "Garden and Pantheon have different source rows and mechanics, no transfer."
+    },
+    {
+      "id": "C15",
+      "claimIds": [
+        "A03",
+        "A07",
+        "A06"
+      ],
+      "type": "PATCH_COVERAGE_GAP",
+      "resolution": null,
+      "notes": "October identity/date stronger; October contents and November changes unavailable."
+    }
+  ],
+  "policy": {
+    "automaticPromotion": false,
+    "unknownIsPass": false,
+    "liveRankingsEnabled": false,
+    "allClaimsScoped": true
+  },
+  "phaseProfiles": [
+    {
+      "encounterId": "prophecy.phalanx-echo",
+      "candidateActivityHashes": [
+        715153594,
+        1077850348,
+        1788465402,
+        3193125350,
+        3637651331,
+        4148187374
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "A05",
+        "A06",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "prophecy.kell-echo",
+      "candidateActivityHashes": [
+        715153594,
+        1077850348,
+        1788465402,
+        3193125350,
+        3637651331,
+        4148187374
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "A05",
+        "A06",
+        "K08"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "vault-of-glass.templar",
+      "candidateActivityHashes": [
+        1485585878,
+        1681562271,
+        3022541210,
+        3711931140,
+        3881495763
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A06",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "garden-of-salvation.consecrated-mind",
+      "candidateActivityHashes": [
+        1042180643,
+        2497200493,
+        2659723068,
+        3458480158,
+        3845997235
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "equilibrium.dredgen-sere",
+      "candidateActivityHashes": [
+        1754635208,
+        2727361621
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "SERE01",
+        "SERE02",
+        "SERE03",
+        "SERE04",
+        "SERE05",
+        "SERE06",
+        "SERE07",
+        "SERE08"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "desert-perpetual.koregos",
+      "candidateActivityHashes": [
+        1044919065,
+        3896382790
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "KN01",
+        "KN02",
+        "KN03",
+        "KN04",
+        "KN05"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "desert-perpetual-epic.koregos",
+      "candidateActivityHashes": [
+        2586252122,
+        3817322389
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "KE01",
+        "KE02",
+        "KE03"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "pantheon.consecrated-mind",
+      "candidateActivityHashes": [
+        3975235718
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A02",
+        "PC01",
+        "PC02",
+        "PC03"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    },
+    {
+      "encounterId": "pantheon.insurrection-prime",
+      "candidateActivityHashes": [
+        206811036,
+        747671496
+      ],
+      "liveActivityHash": null,
+      "phaseHash": null,
+      "clientPatch": null,
+      "difficulty": null,
+      "feats": null,
+      "fireteamSize": null,
+      "fullPhaseSeconds": null,
+      "vulnerableIntervals": null,
+      "usableFireIntervals": null,
+      "precisionIntervals": null,
+      "setupSeconds": null,
+      "health": null,
+      "champions": null,
+      "equipmentLocked": null,
+      "sourceClaims": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A02",
+        "PI01",
+        "PI02",
+        "PI03"
+      ],
+      "status": "UNRESOLVED_CURRENT",
+      "liveVerified": false
+    }
+  ]
+}
