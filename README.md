@@ -50,3 +50,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [71C.1 rotation replay laboratory](https://isla-watson-project.github.io/d2hc-laboratory/rotation-lab.html) — [Research report](HUNTER_ROTATIONS_71C1.md) — [Preview SDK](sdk/71c1-v01-preview1/). Declared hypothetical inputs only.
 
 [71C.2 intelligent rotation search laboratory](https://isla-watson-project.github.io/d2hc-laboratory/rotation-search-lab.html) — [Research report](HUNTER_ROTATIONS_71C2.md) — [Preview SDK](sdk/71c2-v01-preview1/). Bounded declared hypothetical search; measurement intake quarantines unverified evidence.
+
+[71D.1 survivability laboratory](https://isla-watson-project.github.io/d2hc-laboratory/survival-lab.html) — [Research report](HUNTER_SURVIVABILITY_71D1.md) — [Preview SDK](sdk/71d1-v01-preview1/). Declared survival, healing and resistance scenarios, not measured gameplay.

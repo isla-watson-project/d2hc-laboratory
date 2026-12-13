@@ -1,0 +1,80 @@
+{
+  "schema": "D2HC_71D1_SOURCE_OBSERVATIONS_V1",
+  "asOf": "2026-12-13",
+  "basis": "DECLARED_HYPOTHETICAL",
+  "liveVerified": false,
+  "numericalSurvivalProfile": null,
+  "parents": [
+    {
+      "url": "https://drive.google.com/file/d/1LYd2nCtVM2MeMKVpin6C9DmcSH7twmDu/view",
+      "sha256": "7ffee9596e71fa61690a179de4c2bb1e9ddfd47f7207beb59a2f644e8868e16f",
+      "indexedFiles": 19,
+      "registerRow": 223
+    },
+    {
+      "url": "https://drive.google.com/file/d/1llwWf8J9zsRcGqTNHgTmkC2jD84TQ_tM/view",
+      "sha256": "de7ac97c8608781cfc8004cfba6c4773ead0da1ce9b9e7a8975fbdba44ff6c58",
+      "indexedFiles": 152,
+      "registerRow": 210
+    },
+    {
+      "url": "https://drive.google.com/file/d/1O2VmuXGY4CgTP-B_y9C8xlovf9qTPJu-/view",
+      "sha256": "a65d64ad11ed47a0b34a238e3b3044e1455a680fd0aede7140b093bd6feedbcd",
+      "indexedFiles": 16,
+      "registerRow": 221
+    }
+  ],
+  "parentGit": "41ab85141d9c09f6a4368ea15f1fb07fadcdfc72",
+  "sources": [
+    {
+      "id": "D1-S1",
+      "title": "Bungie Help #12: Creating a Good Build",
+      "url": "https://help.bungie.net/hc/en-us/articles/47117806971796--12-Creating-a-Good-Build",
+      "access": "body_read",
+      "locator": "Check your Stats, Health and Class; lines 104\u2013150",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "status": "SUPPORTED_OFFICIAL_DESCRIPTION",
+      "scope": "Health orb healing/flinch below 100; shield recharge and capacity above 100. Class ability overshield above 100. Source ranges not used as interpolated curves."
+    },
+    {
+      "id": "D1-S2",
+      "title": "Bungie Help #13 - Monument of Triumph FAQ",
+      "url": "https://help.bungie.net/hc/en-us/articles/50100493304468--13-Monument-of-Triumph-FAQ",
+      "access": "body_read",
+      "locator": "lines 61\u201366, Armor stats and Set Bonuses",
+      "retrieved": "2026-12-13",
+      "published": null,
+      "status": "SUPPORTED_OFFICIAL_DESCRIPTION",
+      "scope": "Health orb healing/flinch and Ferropotent Rapid Repair shield-regeneration trigger; no specific uptime or DR."
+    },
+    {
+      "id": "D1-S3",
+      "title": "This Week In Destiny - 07/31/2025",
+      "url": "https://www.bungie.net/7/en/News/article/twid_07_31_2025",
+      "access": "body_read",
+      "locator": "Health vs. Shields, lines 172\u2013186",
+      "retrieved": "2026-12-13",
+      "published": "2025-07-31",
+      "status": "DATED_OFFICIAL_HISTORICAL",
+      "scope": "Health and shield regen have different tuning; 100\u2013200 Health improves shield behavior, and lower-band orb benefit covers health and shields. No live timing/scalar applied."
+    },
+    {
+      "id": "D1-S4",
+      "title": "Destiny 2 Update 9.7.0.6",
+      "url": "https://www.bungie.net/7/en-us/News/Article/destiny_2_update_9_7_0_6",
+      "access": "search_extract",
+      "locator": "Search extract Oct 20 2026, General/Eververse; direct body open failed",
+      "retrieved": "2026-12-13",
+      "published": "2026-10-20",
+      "status": "UNRESOLVED_FULL_PATCH_BODY",
+      "scope": "Extract concerns Eververse; insufficient to certify absence of other changes."
+    }
+  ],
+  "limitations": [
+    "No direct gameplay measurement, exact live DR or regeneration curve, stat interpolation, perk stacking, exact current patch, or encounter mapping verified.",
+    "No automatic conversion to simulation inputs. Defensive effect and incoming event values are invented fixture declarations.",
+    "Frozen Recuperation amount conflict remains unresolved, and no orb heal addition automatically applied.",
+    "All inherited measurement and ownership gates remain."
+  ]
+}
