@@ -48,3 +48,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [71B coverage and bounded acceptance audit](https://isla-watson-project.github.io/d2hc-laboratory/encounter-coverage.html) · [Audit report](HUNTER_ENCOUNTER_71B_ACCEPTANCE_AUDIT.md) · [71C input adapter](sdk/71b-v03-audit1/)
 
 [71C.1 rotation replay laboratory](https://isla-watson-project.github.io/d2hc-laboratory/rotation-lab.html) — [Research report](HUNTER_ROTATIONS_71C1.md) — [Preview SDK](sdk/71c1-v01-preview1/). Declared hypothetical inputs only.
+
+[71C.2 intelligent rotation search laboratory](https://isla-watson-project.github.io/d2hc-laboratory/rotation-search-lab.html) — [Research report](HUNTER_ROTATIONS_71C2.md) — [Preview SDK](sdk/71c2-v01-preview1/). Bounded declared hypothetical search; measurement intake quarantines unverified evidence.
