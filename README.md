@@ -26,3 +26,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Practical Hunter adviser v0.4.0](https://isla-watson-project.github.io/d2hc-laboratory/hunter-assembly.html) · [70D.4 scoped release notes](HUNTER_ADVISER_70D4.md) · [Reusable adviser modules](sdk/70d-v04/)
 
 [Integrated Hunter buildcraft v0.5.0](https://isla-watson-project.github.io/d2hc-laboratory/hunter-assembly.html) · [70D.5 integration guide](HUNTER_INTEGRATION_70D5.md) · [Local session facade](sdk/70d-v05/)
+
+[Encounter evidence library v0.1.0](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [71A evidence contract](HUNTER_ENCOUNTER_71A.md) · [Reusable evidence SDK](sdk/71a-v01/)
