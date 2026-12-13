@@ -30,3 +30,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [Encounter evidence library v0.1.0](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [71A evidence contract](HUNTER_ENCOUNTER_71A.md) · [Reusable evidence SDK](sdk/71a-v01/)
 
 [71B encounter mechanics preview 1](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [Research scope and evidence](HUNTER_ENCOUNTER_71B.md) · [Declared phase-window SDK](sdk/71b-v02-preview1/)
+
+[71B encounter mechanics preview 2](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [Batch 2 evidence and capture plan](HUNTER_ENCOUNTER_71B_BATCH2.md) · [Versioned SDK](sdk/71b-v02-preview2/)
