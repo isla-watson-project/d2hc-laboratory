@@ -34,3 +34,5 @@ Destiny 2 Hunter Buildcrafting Laboratory
 [71B encounter mechanics preview 2](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [Batch 2 evidence and capture plan](HUNTER_ENCOUNTER_71B_BATCH2.md) · [Versioned SDK](sdk/71b-v02-preview2/)
 
 [71B encounter mechanics preview 3](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [Batch 3 evidence](HUNTER_ENCOUNTER_71B_BATCH3.md) · [Versioned SDK](sdk/71b-v02-preview3/)
+
+[71B encounter mechanics preview 4](https://isla-watson-project.github.io/d2hc-laboratory/encounter-evidence.html) · [Batch 4 evidence](HUNTER_ENCOUNTER_71B_BATCH4.md) · [Versioned SDK](sdk/71b-v02-preview4/)
